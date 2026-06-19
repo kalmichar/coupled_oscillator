@@ -1,5 +1,10 @@
-def main() -> None:
-    print("Coupled oscillator project: Python version")
+import numpy as np
 
-if __name__ == "__main__"":
+def K(k): #Stiffness matrix
+    return np.array([[2k, -k], [-k, 2k]])
+
+def 
+
+
+if __name__ == "__main__":
     main()
